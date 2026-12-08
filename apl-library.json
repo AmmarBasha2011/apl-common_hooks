@@ -1,0 +1,20 @@
+{
+  "name": "common_hooks",
+  "package": "common-hooks",
+  "version": "1.0.0",
+  "title": "مكتبة common_hooks — مكتبة common_hooks للغة APL للغة APL",
+  "description": "مكتبة common_hooks للغة APL. كلمات عربية للغة APL تلف حزمة common_hooks.",
+  "entry": "common_hooks_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "common-hooks"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "common_hooks"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-common_hooks"
+}
