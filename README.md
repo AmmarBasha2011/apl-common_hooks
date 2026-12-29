@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة common_hooks للغة APL
 
 مكتبة common_hooks للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `common_hooks`.
